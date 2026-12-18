@@ -9,6 +9,8 @@
 
 **Isi Repository:**
 - `TugasBesarBasisData - Kelompok9.docx` : Laporan perancangan basis data
+- `TugasBesarBasisData - Kelompok9 (Final).docx` : Laporan lengkap Bab I-VI dengan bukti eksekusi MySQL pada Bab V
+- `Normalisasi_Data_Rimba_Pulih.xlsx` : Normalisasi UNF, 1NF, 2NF, 3NF beserta analisis dependensi dan pembuktian rumus
 - `db_rimba_pulih.sql` : Script MySQL (DDL, DML, View, Function, Procedure, Looping, Trigger, Transaction)
 - `erd_eer_rimba_pulih.drawio` & `.png` : Diagram ERD-EER
 - `skema_relasi_fisik_rimba_pulih.drawio` & `.png` : Diagram relasi tabel fisik
